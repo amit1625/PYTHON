@@ -1,0 +1,5 @@
+f = open("C:\Users\amitv\OneDrive\Desktop\Code\python\demo.txt", "r")
+data = f.read()
+print(data)
+print(type(data))
+f.close()

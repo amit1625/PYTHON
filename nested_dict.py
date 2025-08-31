@@ -1,0 +1,10 @@
+student={
+    "name":"amit",
+    "score":{
+        "phy":98,
+        "che":97,
+        "math":95,
+    }
+}
+print(student)
+#or
